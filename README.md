@@ -16,7 +16,7 @@ Je trace le plan d'un site, puis je le construis. En ce moment, je suis chef de 
 | [camping-de-la-chalaronne.fr](https://camping-de-la-chalaronne.fr) | Un camping au bord de la rivière | Symfony, Twig |
 | [ginkobodyart.fr](https://ginkobodyart.fr) (bientôt en ligne) | Un salon de tatouage | Symfony, Twig, base de données |
 
-Les dépôts de ces sites sont privés. Je montre volontiers le code en entretien.
+Les dépôts de ces sites sont privés.
 
 ## Ce que je sais faire
 
