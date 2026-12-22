@@ -1,6 +1,6 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="logo-creme.svg">
-  <img src="logo-encre.svg" alt="Enzo Daloia" width="420">
+  <img src="logo-encre.svg" alt="Enzo D’aloia-D’ignazio" width="460">
 </picture>
 
 ### Chef de projet et développeur web
@@ -9,12 +9,13 @@ Je trace le plan d'un site, puis je le construis. En ce moment, je suis chef de 
 
 ## Mes sites
 
-| Site | Pour qui | Avec quoi |
+| Site | Ce qu'on y trouve | Avec quoi |
 | --- | --- | --- |
-| [fabienboyer.fr](https://www.fabienboyer.fr) | Un praticien de shiatsu à Trévoux | Symfony 8, Twig, Docker, GitHub Actions |
-| [restaurant-chez-sandrine.fr](https://restaurant-chez-sandrine.fr) | Un restaurant et ses cartes | Symfony, Twig |
-| [camping-de-la-chalaronne.fr](https://camping-de-la-chalaronne.fr) | Un camping au bord de la rivière | Symfony, Twig |
-| [ginkobodyart.fr](https://ginkobodyart.fr) (bientôt en ligne) | Un salon de tatouage | Symfony, Twig, base de données |
+| [skalistudio.fr](https://skalistudio.fr) | Le sport en images : une galerie par match, publiée par le studio | Symfony 7, Twig, MariaDB |
+| [fabienboyer.fr](https://www.fabienboyer.fr) | Six pratiques de bien-être, un test pour choisir la sienne, une minute pour respirer | Symfony 8, Twig, Docker |
+| [camping-de-la-chalaronne.fr](https://camping-de-la-chalaronne.fr) | Six hectares au bord de l'eau, vus du ciel | Symfony, Twig |
+| [restaurant-chez-sandrine.fr](https://restaurant-chez-sandrine.fr) | Une page, toute la carte, et l'envie de réserver | Symfony, Twig |
+| [ginkobodyart.fr](https://ginkobodyart.fr) (bientôt en ligne) | Un salon de tatouage, trois univers | Symfony, Twig, base de données |
 
 Les dépôts de ces sites sont privés.
 
